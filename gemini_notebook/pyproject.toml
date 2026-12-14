@@ -23,7 +23,7 @@ docs = [
     "marimo>=0.25.2",
 ]
 dev = [
-    "ruff>=0.17.5",
+    "ruff>=0.17.7",
 ]
 
 [tool.ruff]
