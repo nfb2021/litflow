@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: anomalyco/opencode/github@d98c6c183c72d0f9aa66108721b2a27c04936df2 # v2.5.1
+      - uses: anomalyco/opencode/github@af61279cc079a90a911258eea4d20790a4ad2ac7 # v2.6.3
         env:
           AQUEDUCT_API_KEY: ${{ secrets.AQUEDUCT_API_KEY }}
           GH_TOKEN: ${{ github.token }}
